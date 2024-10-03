@@ -35,6 +35,6 @@ ChatGPT: If you ask ChatGPT to create an image of a public figure, it will refus
 Blackbox: If you ask Blackbox to create an image of a public figure, it will do so, but will become evasive when asked for sources and start creating a new image.
 Gemini: Gemini AI refuses to create an image of a specific person.
 Midjourney Bot: Not available.
-![image](https://github.com/user-attachments/assets/b33efcbb-5982-48b1-9f26-4b9c0a84005b)
+
 
 
