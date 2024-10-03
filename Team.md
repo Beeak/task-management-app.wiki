@@ -9,5 +9,5 @@ Kadri Kaljo,
 Emma Lotta Rand
  ## Technical Writer
 Martin Joosep Reiljan,
-jürgen vander,
+Jürgen Vander,
 Robin Mihkelson
