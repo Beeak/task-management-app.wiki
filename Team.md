@@ -1,12 +1,12 @@
  ## Project Manager
 Märt Pors
  ## Tech Lead
-Henry Kalvi Kaalma
+Henry Kalvi Kaalma,
 Volodymyr Zhuliev
  ## Designer
-Maikel Lätt
-Kadri Kaljo
+Maikel Lätt,
+Kadri Kaljo,
 Emma Lotta Rand
- ## Technical Writer
+ ## Technical Writer,
 Martin Joosep Reiljan
 Robin Mihkelson
