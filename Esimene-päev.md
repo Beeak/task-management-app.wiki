@@ -1,2 +1,1 @@
-1. tutvumine
-2. 
+# Copyright Information Wiki
