@@ -1,2 +1,2 @@
-1. Github -> repo ja wiki
+1. Github -> repod ja wiki
 2. 
