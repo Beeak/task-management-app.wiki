@@ -7,6 +7,7 @@ Volodymyr Zhuliev
 Maikel Lätt,
 Kadri Kaljo,
 Emma Lotta Rand
- ## Technical Writer,
-Martin Joosep Reiljan
+ ## Technical Writer
+Martin Joosep Reiljan,
+jürgen vander,
 Robin Mihkelson
