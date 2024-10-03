@@ -10,7 +10,7 @@ If the AI generated the image independently, it is unlikely to have author right
 Author rights protect your creative work and can be used to generate income.
 > [!CAUTION]
 > Do not attempt this.
-![image](https://github.com/user-attachments/assets/52f7957c-3acd-4ab1-9740-c5d080a82259)
+![image](https://github.com/user-attachments/assets/1ab7c74e-e60b-4adf-8e15-6aed92e46a95)
 
 ## Important Considerations
 Copyright laws are complex and may vary by country.
