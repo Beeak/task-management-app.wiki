@@ -38,7 +38,7 @@ Author rights protect your creative work and can be used to generate income.
 + The office may consider revising its guidelines for registering AI-generated images in the future.
 + The line between human and machine authorship is difficult to draw, and it is likely that copyright law will continue to evolve as AI technology advances.
 ## Fact-Checking
-+ #**ChatGPT**: If you ask ChatGPT to create an image of a public figure, it will refuse due to political and legal reasons.
++ # **ChatGPT**: If you ask ChatGPT to create an image of a public figure, it will refuse due to political and legal reasons.
 + ## Blackbox:  If you ask Blackbox to create an image of a public figure, it will do so, but will become evasive when asked for sources and start creating a new image.
 Gemini: Gemini AI refuses to create an image of a specific person.
 Midjourney Bot: Not available.
