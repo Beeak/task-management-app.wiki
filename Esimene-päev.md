@@ -8,6 +8,8 @@ The image may be subject to copyright, public image rights, and trademark laws.
 The author of an AI-generated image is typically the person who created the image or provided the instructions for its creation.
 If the AI generated the image independently, it is unlikely to have author rights.
 Author rights protect your creative work and can be used to generate income.
+> [!CAUTION]
+> Do not attempt this.
 ![image](https://github.com/user-attachments/assets/52f7957c-3acd-4ab1-9740-c5d080a82259)
 
 ## Important Considerations
