@@ -1,5 +1,4 @@
 # Progression
-
 ## Frontend
 * The frontend development is currently in progress. Our team is actively working on building the user interface and user experience of the application.
 
