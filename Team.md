@@ -4,7 +4,7 @@
 - Henry Kalvi Kaalma - Mainly learned how to specifically use Laravel to build a standalone API, how to troubleshoot it and overall understood how authentication works better, also learned some teamwork!
 - Volodymyr Zhuliev - I've learned how to communicate effectively and work as a team during this project.
  ## Designer
-- Maikel Lätt
+- Maikel Lätt - I learned how to use Figma and how to clone a GitHub repo to my computer. This whole project was very difficult for a freshman, but it gave me a lot of insight for the future.
 - Kadri Kaljo
 - Emma Lotta Rand
  ## Technical Writer
