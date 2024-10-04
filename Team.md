@@ -5,9 +5,9 @@
 - Volodymyr Zhuliev - I've learned how to communicate effectively and work as a team during this project.
  ## Designer
 - Maikel Lätt - I learned how to use Figma and how to clone a GitHub repo to my computer. This whole project was very difficult for a freshman, but it gave me a lot of insight for the future.
-- Kadri Kaljo
+- Kadri Kaljo - During the project, I learned how to use Figma and gained valuable experience in teamwork. Additionally, I picked up many new tips that still need some time to fully sink in.
 - Emma Lotta Rand
  ## Technical Writer
 - Martin Joosep Reiljan - I learned how to make better use of GitHub Wiki and helped my team members with their issues. I also assisted them with Figma from time to time and conducted research to support them with issues.
 - Jürgen Vander - The main thing I learned is how to document in a GitHub wiki, and I discovered how good Blackbox AI's image generation is.
-- Robin Mihkelson
+- Robin Mihkelson - I enhanced my proficiency in utilizing GitHub Wiki and provided support to my team in Figma by conducting thorough reviews.
