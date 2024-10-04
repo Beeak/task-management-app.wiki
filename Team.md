@@ -1,7 +1,7 @@
  ## Project Manager
 - Märt Pors
  ## Tech Lead
-- Henry Kalvi Kaalma
+- Henry Kalvi Kaalma - Õppisin peamiselt, kuidas Laraveliga spetsiaalselt APIt ehitada, tiimitööd
 - Volodymyr Zhuliev
  ## Designer
 - Maikel Lätt
