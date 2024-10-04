@@ -4,10 +4,10 @@
 - Henry Kalvi Kaalma
 - Volodymyr Zhuliev
  ## Designer
-- Maikel Lätt,
-- Kadri Kaljo,
+- Maikel Lätt
+- Kadri Kaljo
 - Emma Lotta Rand
  ## Technical Writer
-- Martin Joosep Reiljan,
-- Jürgen Vander,
+- Martin Joosep Reiljan
+- Jürgen Vander
 - Robin Mihkelson
